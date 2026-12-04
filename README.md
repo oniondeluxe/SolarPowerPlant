@@ -1,13 +1,11 @@
 # SolarPower
 
 This is a .NET Core tidbit solution for a Web API that simulates solar power plants.  
-&copy; 2025 Daniel Žagar
+&copy; 2026 Daniel Zagar
 
 ## Personal note
 
-The compilation of material serves two purposes:
-* To solve the tasks at hand, as given in the home assignment. 
-* To illustrate my programming style, and how I usually prefer to arrange Visual Studio projects
+The compilation of material serves the purpose of illustrating my programming style, and how I usually prefer to arrange Visual Studio projects
 
 
 ## Getting started
